@@ -1,0 +1,38 @@
+<resources>
+    <string name="app_name" translatable="false">Plotter</string>
+    <string name="empty_value" translatable="false">—</string>
+    <string name="include_text">Include text</string>
+    <string name="recording_text">Recording text and numbers</string>
+    <string name="recording_numbers">Recording numbers only</string>
+    <string name="allow_camera">Allow camera access</string>
+    <string name="guide_hint">Drag inside to move. Drag an edge or corner to resize.</string>
+    <string name="latest_reading">Latest reading</string>
+    <string name="starting_camera">Starting camera…</string>
+    <string name="interval">Interval</string>
+    <string name="interval_description">Recording interval in seconds</string>
+    <string name="seconds">sec</string>
+    <string name="start_recording">Start recording</string>
+    <string name="save_csv">Save CSV</string>
+    <string name="clear_readings">Clear data</string>
+    <string name="camera_required">Allow camera access to scan.</string>
+    <string name="ready">Ready to record</string>
+    <string name="retry_camera">Retry camera</string>
+    <string name="camera_unavailable">Camera unavailable</string>
+    <string name="invalid_interval">Enter 1 to 3600 seconds.</string>
+    <string name="reading_text">Scanning for text…</string>
+    <string name="reading_number">Scanning for a number…</string>
+    <string name="stopped">Recording stopped</string>
+    <string name="recognition_error">Text recognition failed.</string>
+    <string name="no_text">No text detected</string>
+    <string name="no_number">No number detected</string>
+    <string name="recording">Recording</string>
+    <string name="save_error">Could not save the reading.</string>
+    <string name="stop_recording">Stop recording</string>
+    <string name="location_error">Could not open the file picker.</string>
+    <string name="csv_saved">CSV saved</string>
+    <string name="csv_error">Could not save the CSV file.</string>
+    <string name="confirm_clear">Clear all readings?</string>
+    <string name="cancel">Cancel</string>
+    <string name="clear">Clear</string>
+    <string name="reading_count">Readings: %1$d</string>
+</resources>

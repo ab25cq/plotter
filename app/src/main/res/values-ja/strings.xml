@@ -1,0 +1,36 @@
+<resources>
+    <string name="include_text">文字列も読み取る</string>
+    <string name="recording_text">記録中（文字列を含む）</string>
+    <string name="recording_numbers">記録中（数値のみ）</string>
+    <string name="allow_camera">カメラを許可</string>
+    <string name="guide_hint">枠の中をドラッグで移動、角や辺でサイズ調整</string>
+    <string name="latest_reading">最新の記録</string>
+    <string name="starting_camera">カメラを準備しています</string>
+    <string name="interval">記録間隔</string>
+    <string name="interval_description">記録間隔（秒）</string>
+    <string name="seconds">秒</string>
+    <string name="start_recording">記録を開始</string>
+    <string name="save_csv">CSVを保存</string>
+    <string name="clear_readings">記録を消去</string>
+    <string name="camera_required">読み取りにはカメラの許可が必要です</string>
+    <string name="ready">記録できます</string>
+    <string name="retry_camera">カメラを再試行</string>
+    <string name="camera_unavailable">カメラを使用できません</string>
+    <string name="invalid_interval">1〜3600秒で入力してください</string>
+    <string name="reading_text">文字列を読み取っています</string>
+    <string name="reading_number">数値を読み取っています</string>
+    <string name="stopped">記録を停止しました</string>
+    <string name="recognition_error">文字認識を実行できませんでした</string>
+    <string name="no_text">文字列を読み取れませんでした</string>
+    <string name="no_number">数値を読み取れませんでした</string>
+    <string name="recording">記録中</string>
+    <string name="save_error">記録を保存できませんでした</string>
+    <string name="stop_recording">記録を停止</string>
+    <string name="location_error">CSVの保存先を開けませんでした</string>
+    <string name="csv_saved">CSVを保存しました</string>
+    <string name="csv_error">CSVを保存できませんでした</string>
+    <string name="confirm_clear">すべての記録を消去しますか？</string>
+    <string name="cancel">キャンセル</string>
+    <string name="clear">消去</string>
+    <string name="reading_count">%1$d 件</string>
+</resources>
