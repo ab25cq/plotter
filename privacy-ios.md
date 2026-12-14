@@ -14,7 +14,7 @@
 
 ## 回転機能の購入とお問い合わせ
 
-回転機能の買い切り購入（donate）の決済は Apple が処理します。アプリは購入確認と復元のために StoreKit の取引情報を端末内で確認します。開発者はカード番号を取得しません。記録の消去後も Apple の購入履歴は残ります。
+回転機能の買い切り購入の決済は Apple が処理します。アプリは購入確認と復元のために StoreKit の取引情報を端末内で確認します。開発者はカード番号を取得しません。記録の消去後も Apple の購入履歴は残ります。
 
 お問い合わせは [GitHub Issues](https://github.com/ab25cq/plotter/issues) へ。公開されるため、個人情報や記録内容の投稿はお控えください。
 
@@ -34,6 +34,6 @@ Save CSV writes records to the location you select. Delete exported files separa
 
 ## Rotation purchase and contact
 
-Apple processes the optional one-time rotation purchase (donate). Plotter checks StoreKit transactions on your device to verify and restore purchases. The developer does not receive your card number. Clearing readings preserves your Apple purchase history.
+Apple processes the optional one-time rotation purchase. Plotter checks StoreKit transactions on your device to verify and restore purchases. The developer does not receive your card number. Clearing readings preserves your Apple purchase history.
 
 Contact the developer via [GitHub Issues](https://github.com/ab25cq/plotter/issues). Posts are public, so please omit private information and readings.
