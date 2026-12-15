@@ -12,9 +12,9 @@
 
 「CSVを保存」で指定した保存先に記録を書き出します。ファイルは保存先で別途削除してください。クラウドを選択した場合、そのサービスのプライバシーポリシーが適用されます。開発者は画像や記録を収集、販売、第三者に提供しません。
 
-## 回転機能の購入とお問い合わせ
+## 回転機能とお問い合わせ
 
-回転機能の買い切り購入の決済は Apple が処理します。アプリは購入確認と復元のために StoreKit の取引情報を端末内で確認します。開発者はカード番号を取得しません。記録の消去後も Apple の購入履歴は残ります。
+回転を含むすべての機能を無料で利用できます。アプリ内購入はありません。
 
 お問い合わせは [GitHub Issues](https://github.com/ab25cq/plotter/issues) へ。公開されるため、個人情報や記録内容の投稿はお控えください。
 
@@ -32,8 +32,8 @@ Plotter stores readings and timestamps in private app storage for display and CS
 
 Save CSV writes records to the location you select. Delete exported files separately there. If you choose a cloud provider, its privacy policy applies. The developer does not collect, sell or share camera images or readings.
 
-## Rotation purchase and contact
+## Rotation and contact
 
-Apple processes the optional one-time rotation purchase. Plotter checks StoreKit transactions on your device to verify and restore purchases. The developer does not receive your card number. Clearing readings preserves your Apple purchase history.
+All features, including reading rotation, are free. The app does not offer in-app purchases.
 
 Contact the developer via [GitHub Issues](https://github.com/ab25cq/plotter/issues). Posts are public, so please omit private information and readings.
